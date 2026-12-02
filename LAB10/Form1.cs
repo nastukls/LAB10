@@ -67,10 +67,10 @@ namespace LAB10
 
             labelResult.Text =
                 "Анкета участника:" +
-                "Имя: " + name +
-                "Возраст: " + age +
+                " Имя: " + name +
+                " Возраст: " + age +
                 "\nМероприятие: " + eventName +
-                "Формат участия: " + format +
+                " Формат участия: " + format +
                 "\nУведомления: " + notifications;
         }
 
